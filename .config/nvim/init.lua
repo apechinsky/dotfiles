@@ -1,4 +1,5 @@
 require("anton.core")
+require("anton.filetypes")
 require("anton.colors")
 require("anton.options")
 require("anton.lazy")
