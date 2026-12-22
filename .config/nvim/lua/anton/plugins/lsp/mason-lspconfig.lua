@@ -70,6 +70,10 @@ local servers = {
 
     groovyls = {
     },
+
+    tofu_ls = {
+    },
+
 }
 
 return {
