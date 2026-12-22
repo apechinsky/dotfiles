@@ -28,4 +28,4 @@ end, {
 
 vim.keymap.set('n', "<Leader>kt", function ()
     kubernetes.toggle_schema(0)
-end, { desc = 'Toggle Kubernetes schema for the current file' })
+end, { buffer = 0, desc = 'Toggle Kubernetes schema for the current file' })
