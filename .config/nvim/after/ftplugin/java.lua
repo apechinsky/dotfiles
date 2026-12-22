@@ -1,6 +1,11 @@
 -- Java LSP configuration
 -- See: Troubleshooting at the end of the file
 
+-- Java library sources opened from Kotlin code are served by kotlin-lsp (see anton/kotlin/jar.lua)
+if require('anton.kotlin.jar').is_jar_buffer(0) then
+    return
+end
+
 local HOME = os.getenv('HOME')
 local utils = require('anton.core.utils')
 local xdg = require("anton.core.xdg")

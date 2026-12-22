@@ -128,6 +128,8 @@ return {
                 require('anton.keymaps').kotlin_keymap({ noremap = true, silent = true, buffer = bufnr })
             end,
         })
+        -- kotlin-lsp returns 'jar:' URIs for library sources (go to definition, references)
+        require('anton.kotlin.jar').setup()
 
         require('mason-lspconfig').setup(opts)
     end,

@@ -105,10 +105,13 @@ end
 --
 -- Returns full method name (package.Outer$Inner.method) or nil.
 --
-function M.get_current_method_full()
+-- @param delimiter delimiter between class name and method name (default: '.')
+--
+function M.get_current_method_full(delimiter)
+    delimiter = delimiter or '.'
     local class = M.get_current_class_full()
     local method = M.get_current_method()
-    return class and method and (class .. '.' .. method) or nil
+    return class and method and (class .. delimiter .. method) or nil
 end
 
 return M
